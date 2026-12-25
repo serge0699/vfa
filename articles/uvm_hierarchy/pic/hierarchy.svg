@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1316" height="244.9" viewBox="20 59 1316 244.9" role="img"><rect x="20" y="59" width="1316" height="244.9" fill="white"/>
+<g transform="translate(24 64)"><rect x="0" y="0" width="720" height="234.9" rx="6" fill="#E2F0D9" stroke="#111111" stroke-width="1.6"/>
+<text x="360.231" y="25.769" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans Mono" font-size="17.45" fill="#0000B5" xml:space="preserve">my_comp_0<tspan fill="#111111"> c0</tspan></text>
+<rect x="24" y="50.4" width="411" height="166.5" rx="6" fill="#D3E7C5" stroke="#111111" stroke-width="1.6"/>
+<text x="229.790" y="75.914" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans Mono" font-size="17.45" fill="#0000B5" xml:space="preserve">my_comp_1<tspan fill="#111111"> c1</tspan></text>
+<rect x="48" y="100.8" width="363" height="39.6" rx="6" fill="#BFD9AC" stroke="#111111" stroke-width="1.6"/>
+<text x="229.789" y="121.089" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans Mono" font-size="17.45" fill="#0000B5" xml:space="preserve">my_comp_2<tspan fill="#111111"> c2_1</tspan></text>
+<rect x="48" y="159.3" width="363" height="39.6" rx="6" fill="#BFD9AC" stroke="#111111" stroke-width="1.6"/>
+<text x="230.126" y="179.631" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans Mono" font-size="17.45" fill="#0000B5" xml:space="preserve">my_comp_2<tspan fill="#111111"> c2_2</tspan></text>
+<rect x="459" y="50.4" width="237" height="166.5" rx="6" fill="#D3E7C5" stroke="#111111" stroke-width="1.6"/>
+<text x="578.127" y="134.063" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans Mono" font-size="17.45" fill="#0000B5" xml:space="preserve">my_comp_2<tspan fill="#111111"> c2</tspan></text></g>
+<defs>
+  <marker id="inherit" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M0 0L10 5L0 10Z" fill="#111111"/>
+  </marker>
+</defs>
+<g transform="translate(-48 0)">
+<g fill="none" stroke="#111111" stroke-width="1.6">
+  <path d="M868 98.2V131.275H930" marker-end="url(#inherit)"/>
+  <path d="M958 148.375V281.8"/>
+  <path d="M958 181.45H1020" marker-end="url(#inherit)"/>
+  <path d="M958 231.625H1020" marker-end="url(#inherit)"/>
+  <path d="M958 281.8H1020" marker-end="url(#inherit)"/>
+</g>
+<g fill="#FFFFFF" stroke="#111111" stroke-width="1.6">
+  <rect x="840" y="64" width="360" height="34.2"/>
+  <rect x="930" y="114.175" width="360" height="34.2"/>
+  <rect x="1020" y="164.35" width="360" height="34.2"/>
+  <rect x="1020" y="214.525" width="360" height="34.2"/>
+  <rect x="1020" y="264.7" width="360" height="34.2"/>
+</g>
+<g fill="#0000B5" font-family="DejaVu Sans Mono" font-size="17.45" text-anchor="middle" dominant-baseline="central">
+  <text x="1020.058" y="81.134">uvm_object</text>
+  <text x="1110.058" y="130.857">uvm_component</text>
+  <text x="1200.229" y="181.346">my_comp_0</text>
+  <text x="1200.289" y="231.418">my_comp_1</text>
+  <text x="1200.624" y="281.697">my_comp_2</text>
+</g>
+</g>
+</svg>

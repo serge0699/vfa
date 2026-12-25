@@ -15,3 +15,4 @@
 - [SystemVerilog Gotchas, Tips and Tricks, часть 1.](articles/gotchas_0/README.md)
 - [SystemVerilog Gotchas, Tips and Tricks, часть 2.](articles/gotchas_1/README.md)
 - [SystemVerilog Gotchas, Tips and Tricks, часть 3.](articles/gotchas_2/README.md)
+- [Demystifying UVM: Иерархия.](articles/uvm_hierarchy/README.md)
