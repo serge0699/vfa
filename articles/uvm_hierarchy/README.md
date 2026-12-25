@@ -457,7 +457,7 @@ endmodule
 
 ![](./pic/hierarchy.png)
 
-Для реализации полного кода иерархии вложенности объявим три класса в [`src/test/test_pkg.sv`](https://github.com/serge0699/vfa/blob/master/articles/uvm_hierarchy/src/test/test_pkg.sv) и зарегистрируем их в фабрике. У `my_comp_2` нет иерархических потомков, в теле класса объявлен только конструктор.
+Для полной реализации объявим три класса в [`src/test/test_pkg.sv`](https://github.com/serge0699/vfa/blob/master/articles/uvm_hierarchy/src/test/test_pkg.sv) и зарегистрируем их в фабрике. У `my_comp_2` нет иерархических потомков, в теле класса объявлен только конструктор.
 
 ```verilog
 class my_comp_2 extends uvm_component;
